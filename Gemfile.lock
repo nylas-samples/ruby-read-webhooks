@@ -19,7 +19,7 @@ GEM
       yajl-ruby (~> 1.4.3, >= 1.2.1)
     puma (6.3.1)
       nio4r (~> 2.0)
-    rack (2.2.8)
+    rack (2.2.25)
     rack-protection (3.1.0)
       rack (~> 2.2, >= 2.2.4)
     rest-client (2.1.0)
@@ -52,7 +52,7 @@ PLATFORMS
 DEPENDENCIES
   nylas (= 6.0.0.beta.1)
   puma (= 6.3.1)
-  rack (= 2.2.8)
+  rack (= 2.2.25)
   sinatra (= 3.1.0)
   sinatra-contrib (= 3.1.0)
 
